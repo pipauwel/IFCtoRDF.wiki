@@ -15,7 +15,7 @@ Make sure you're on the right branch (master)
 
     % git checkout master
 
-# Check/Update CHANGES.txt
+# Check/Update CHANGES.md
 
 Please ensure that the details in [CHANGES.md](https://github.com/pipauwel/IFCtoRDF/blob/master/CHANGES.md) are accurate.
 
