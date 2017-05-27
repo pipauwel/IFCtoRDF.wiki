@@ -78,7 +78,7 @@ We now do the release proper.
 
     % mvn release:clean release:prepare 
 
-N.B. If the final command fails this may be due to non-interactive mode being activated in your local Git client. This can easily be overcome by explicitly passing in the -Dusername=${username} -Dpassword=${password} arguments to the command. Your username and password can be located within your GoogleCode? profile.
+N.B. If the final command fails this may be due to non-interactive mode being activated in your local Git client. This can easily be overcome by explicitly passing in the -Dusername=${username} -Dpassword=${password} arguments to the command.
 
 This will create and commit the release tag and bump the development version in the pom.xml file. Build & Deploy to Sonatype
 
@@ -104,29 +104,16 @@ If this command fails, ensure that you have the sonatype server configuration wi
     % Navigate to the Staging Repositories side tab and locate the stating release.
     % Close the repository so that others can view and review it. 
 
-# Hold a Community VOTE
-
-    % Head over to the Crawer Commons mailing list and create a thread which details the tag and staging release.
-    % Collect votes, give it time to bake.
-    % If all is good head back to the staging repository and Release the artifacts. 
-
-# Update the Javadoc link on the project main page
-
-    % Click on the Administer link
-    % Update the *User Documentation* section to link to the new Javadoc index.html file, e.g. * [http://crawler-commons.googlecode.com/svn/wiki/javadoc/0.5/index.html Javadoc] 
-
 # Update CHANGES.txt
 
 Create a new "current release" block at the top of the file, which will say something like:
 
-    Current Development 0.7-SNAPSHOT (yyyy-mm-dd)
+    Current Development 0.2-SNAPSHOT (yyyy-mm-dd)
 
 And then commit this to the master branch.
 
 # Publicize
 
-Post to the crawler-commons list, as well as Nutch, Bixo, LinkedIn?, Twitter etc.
+Post to the relevant lists... e.g. https://www.w3.org/community/lbd/
 
-# Additional Information
-
-It is common for developers unfamiliar with staging, snapshot and release repositories to encounter difficulties when attempting to release artifacts. Much more information on the OSS Sonatype platform can be found here 
+Please report any issues with this workflow to lewis dot mcgibbney at gmail dot com
