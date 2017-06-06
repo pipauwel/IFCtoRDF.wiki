@@ -64,7 +64,7 @@ At this stage is it imperative to check the resulting artifacts as we wish to ir
 # Commit to Git & Tag
 
 Before we commit the tag and set ourselves up for the next development drive, we want to commit the new Javadocs to Git.
-
+<!--
     % cd ../
     You may wish to execute git status to ensure that all the files you wish are being committed
     % find wiki/javadoc -name "*.html" | xargs -I filename svn propset svn:mime-type text/html filename
@@ -73,6 +73,7 @@ Before we commit the tag and set ourselves up for the next development drive, we
     % git add -A 
     % git commit -m "X.Y Release Javadoc"
     % cd trunk
+-->
 
 We now do the release proper.
 
@@ -106,7 +107,7 @@ If this command fails, ensure that you have the sonatype server configuration wi
     % Navigate to the Staging Repositories side tab and locate the stating release.
     % Close the repository so that others can view and review it. 
 
-# Update CHANGES.txt
+# Update CHANGES.md
 
 Create a new "current release" block at the top of the file, which will say something like:
 
