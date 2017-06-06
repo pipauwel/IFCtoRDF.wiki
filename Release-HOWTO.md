@@ -80,7 +80,9 @@ We now do the release proper.
 
 N.B. If the final command fails this may be due to non-interactive mode being activated in your local Git client. This can easily be overcome by explicitly passing in the -Dusername=${username} -Dpassword=${password} arguments to the command.
 
-This will create and commit the release tag and bump the development version in the pom.xml file. Build & Deploy to Sonatype
+This will create and commit the release tag and bump the development version in the pom.xml file. 
+
+# Build & Deploy to Sonatype
 
 This will build the pom, jar, javadoc, signatures and sources, and push them to the Sonatype staging repository
 
