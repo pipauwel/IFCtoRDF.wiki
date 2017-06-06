@@ -65,8 +65,8 @@ At this stage is it imperative to check the resulting artifacts as we wish to ir
 
 Before we commit the tag and set ourselves up for the next development drive, we want to commit the new Javadocs to Git.
 
-    % mkdir -p /tmp/javadoc/X.Y/
-    % cp -r target/site/apidocs/ /tmp/javadoc/X.Y/
+    % mv tmp/javadoc/X.Y .​
+    % rm -r tmp/​
     % git add -A 
     % git commit -a -m "X.Y Release Javadoc"
     % git push
