@@ -1,6 +1,8 @@
 # Introduction 
 This page describes how to do a release of IFCtoRDF. As we are using pure Maven for build lifecycle management, it is drop dead easy :0). So hold on to your hats, here we go!
 
+**N.B.** BEFORE RELEASING THIS PROJECT, YOU SHOULD ALWAYS CHECK IF YOU HAVE DEFINED THE MOST RECENT VERSION OF [pipauwel/EXPRESStoOWL](https://github.com/pipauwel/EXPRESStoOWL), the version can be obtained from [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22EXPRESStoOWL%22).
+
 # Details
 
 First, checkout a fresh version of the ENTIRE IFCtoRDF Github repository
@@ -43,6 +45,7 @@ In all of the steps below, replace X.Y with the actual release number.
     % git checkout gh-pages
     % git pull
     % mv /tmp/javadoc/X.Y .
+    % git add X.Y
     % git commit -a -m "X.Y Release Javadoc"
     % git push
     % git checkout master
@@ -62,26 +65,6 @@ Executing the above makes life a breeze for us. It does the following:
 At this stage is it imperative to check the resulting artifacts as we wish to iron out any discrepancies.
 
 # Commit to Git & Tag
-
-Before we commit the tag and set ourselves up for the next development drive, we want to commit the new Javadocs to Git.
-
-    % mv tmp/javadoc/X.Y .​
-    % rm -r tmp/​
-    % git add -A 
-    % git commit -a -m "X.Y Release Javadoc"
-    % git push
-
-<!--
-    % cd ../
-    You may wish to execute git status to ensure that all the files you wish are being committed
-    % find wiki/javadoc -name "*.html" | xargs -I filename svn propset svn:mime-type text/html filename
-    % find wiki/javadoc -name "*.gif" | xargs -I filename svn propset svn:mime-type image/gif filename
-    % find wiki/javadoc -name "*.css" | xargs -I filename svn propset svn:mime-type text/css filename
-    % git add -A 
-    % git commit -m "X.Y Release Javadoc"
-    % cd trunk
--->
-
 We now do the release proper.
 
     % mvn release:clean release:prepare 
@@ -112,7 +95,8 @@ If this command fails, ensure that you have the sonatype server configuration wi
 
     % Browse to [https://oss.sonatype.org/index.html] and log in.
     % Navigate to the Staging Repositories side tab and locate the stating release.
-    % Close the repository so that others can view and review it. 
+    % 'Close' (by clicking on the correct row in the table representing the artifact you want to release) the repository so that others can view and review it.
+    % Once you have reviewed it, 'Release' it (by clicking on the correct row in the table representing the artifact you want to release).
 
 # Update CHANGES.md
 
